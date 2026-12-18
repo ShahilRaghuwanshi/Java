@@ -46,6 +46,7 @@ public class FirstWindow extends JFrame {
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setBounds(100, 100, 450, 300);
 		Heading = new JPanel();
+		Heading.setBackground(new Color(255, 255, 128));
 		Heading.setBorder(new EmptyBorder(5, 5, 5, 5));
 		setContentPane(Heading);
 		Heading.setLayout(null);
